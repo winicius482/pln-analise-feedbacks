@@ -1,6 +1,6 @@
 # 💬 PLN: Análise de Feedbacks de Clientes
 
-Trabalho acadêmico de Processamento de Linguagem Natural (PLN) em português. O script processa feedbacks reais de clientes sobre produtos (positivos e negativos) e passa por três etapas: pré-processamento, representação vetorial das palavras e análise de sentimento.
+Trabalho acadêmico de Processamento de Linguagem Natural (PLN) em português. O script processa uma lista de feedbacks de clientes sobre produtos, positivos e negativos, e passa por três etapas: pré-processamento, representação vetorial das palavras e análise de sentimento.
 
 ## ⚙️ Etapas
 
